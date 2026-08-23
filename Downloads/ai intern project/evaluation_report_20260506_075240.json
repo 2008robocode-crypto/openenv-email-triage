@@ -1,0 +1,1326 @@
+{
+  "summary": {
+    "total_prompts": 20,
+    "successful": 20,
+    "failed": 0,
+    "executable": 20,
+    "total_retries": 20,
+    "total_latency": 0.0064411163330078125,
+    "by_category": {
+      "unknown": {
+        "success": 10,
+        "total": 10
+      },
+      "vague": {
+        "success": 2,
+        "total": 2
+      },
+      "conflicting": {
+        "success": 2,
+        "total": 2
+      },
+      "incomplete": {
+        "success": 2,
+        "total": 2
+      },
+      "ambiguous": {
+        "success": 2,
+        "total": 2
+      },
+      "complex": {
+        "success": 1,
+        "total": 1
+      },
+      "technical": {
+        "success": 1,
+        "total": 1
+      }
+    },
+    "failure_types": {},
+    "timestamp": "2026-05-06T07:52:40.878098",
+    "success_rate": 100.0,
+    "executable_rate": 100.0,
+    "avg_retries": 1.0,
+    "avg_latency": 0.0003220558166503906
+  },
+  "detailed_results": [
+    {
+      "prompt_id": "real_1",
+      "category": "unknown",
+      "prompt_summary": "Build a CRM with login, contacts, dashboard, role-based access, and premium plan with payments. Admi",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0010533332824707031,
+      "errors": [],
+      "warnings": [],
+      "config_size": 3769,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.878379",
+        "user_prompt": "Build a CRM with login, contacts, dashboard, role-based access, and premium plan with payments. Admins can see analytics.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'contacts' initialized",
+          "\u2713 Database table 'payments' initialized",
+          "\u2713 Database table 'dashboards' initialized",
+          "\u2713 API endpoint 'GET /api/contacts' registered",
+          "\u2713 API endpoint 'GET /api/contacts/{id}' registered",
+          "\u2713 API endpoint 'POST /api/contacts' registered",
+          "\u2713 API endpoint 'PUT /api/contacts/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/contacts/{id}' registered",
+          "\u2713 API endpoint 'GET /api/payments' registered",
+          "\u2713 API endpoint 'GET /api/payments/{id}' registered",
+          "\u2713 API endpoint 'POST /api/payments' registered",
+          "\u2713 API endpoint 'PUT /api/payments/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/payments/{id}' registered",
+          "\u2713 API endpoint 'GET /api/dashboards' registered",
+          "\u2713 API endpoint 'GET /api/dashboards/{id}' registered",
+          "\u2713 API endpoint 'POST /api/dashboards' registered",
+          "\u2713 API endpoint 'PUT /api/dashboards/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/dashboards/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 UI page '/contacts' ( Contacts) registered",
+          "\u2713 UI page '/admin' ( Admin) registered",
+          "\u2713 UI page '/analytics' ( Analytics) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 27
+      }
+    },
+    {
+      "prompt_id": "real_2",
+      "category": "unknown",
+      "prompt_summary": "Create an e-commerce platform with product listing, shopping cart, checkout, payment processing, ord",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0004742145538330078,
+      "errors": [],
+      "warnings": [],
+      "config_size": 3460,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.879653",
+        "user_prompt": "Create an e-commerce platform with product listing, shopping cart, checkout, payment processing, order tracking, and admin inventory management.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'products' initialized",
+          "\u2713 Database table 'orders' initialized",
+          "\u2713 Database table 'payments' initialized",
+          "\u2713 API endpoint 'GET /api/products' registered",
+          "\u2713 API endpoint 'GET /api/products/{id}' registered",
+          "\u2713 API endpoint 'POST /api/products' registered",
+          "\u2713 API endpoint 'PUT /api/products/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/products/{id}' registered",
+          "\u2713 API endpoint 'GET /api/orders' registered",
+          "\u2713 API endpoint 'GET /api/orders/{id}' registered",
+          "\u2713 API endpoint 'POST /api/orders' registered",
+          "\u2713 API endpoint 'PUT /api/orders/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/orders/{id}' registered",
+          "\u2713 API endpoint 'GET /api/payments' registered",
+          "\u2713 API endpoint 'GET /api/payments/{id}' registered",
+          "\u2713 API endpoint 'POST /api/payments' registered",
+          "\u2713 API endpoint 'PUT /api/payments/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/payments/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 UI page '/admin' ( Admin) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 25
+      }
+    },
+    {
+      "prompt_id": "real_3",
+      "category": "unknown",
+      "prompt_summary": "Build a project management tool with tasks, teams, real-time collaboration, comments, file attachmen",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0002875328063964844,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1798,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.880326",
+        "user_prompt": "Build a project management tool with tasks, teams, real-time collaboration, comments, file attachments, and Gantt chart visualization.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "real_4",
+      "category": "unknown",
+      "prompt_summary": "Create a social network with user profiles, friend connections, feed, messaging, notifications, and ",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00021600723266601562,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1889,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.880726",
+        "user_prompt": "Create a social network with user profiles, friend connections, feed, messaging, notifications, and content sharing.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'users' initialized",
+          "\u2713 API endpoint 'GET /api/users' registered",
+          "\u2713 API endpoint 'GET /api/users/{id}' registered",
+          "\u2713 API endpoint 'POST /api/users' registered",
+          "\u2713 API endpoint 'PUT /api/users/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/users/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "real_5",
+      "category": "unknown",
+      "prompt_summary": "Build a booking platform for services with service listings, availability calendar, booking manageme",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00022792816162109375,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1832,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.881052",
+        "user_prompt": "Build a booking platform for services with service listings, availability calendar, booking management, payments, and customer reviews.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'payments' initialized",
+          "\u2713 API endpoint 'GET /api/payments' registered",
+          "\u2713 API endpoint 'GET /api/payments/{id}' registered",
+          "\u2713 API endpoint 'POST /api/payments' registered",
+          "\u2713 API endpoint 'PUT /api/payments/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/payments/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "real_6",
+      "category": "unknown",
+      "prompt_summary": "Create an online learning platform with courses, lessons, quizzes, student progress tracking, certif",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0002219676971435547,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1853,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.881412",
+        "user_prompt": "Create an online learning platform with courses, lessons, quizzes, student progress tracking, certificates, and instructor dashboards.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'dashboards' initialized",
+          "\u2713 API endpoint 'GET /api/dashboards' registered",
+          "\u2713 API endpoint 'GET /api/dashboards/{id}' registered",
+          "\u2713 API endpoint 'POST /api/dashboards' registered",
+          "\u2713 API endpoint 'PUT /api/dashboards/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/dashboards/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "real_7",
+      "category": "unknown",
+      "prompt_summary": "Build a messaging app with direct messages, group chats, file sharing, user presence, and message hi",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00021696090698242188,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1879,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.881729",
+        "user_prompt": "Build a messaging app with direct messages, group chats, file sharing, user presence, and message history.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'users' initialized",
+          "\u2713 API endpoint 'GET /api/users' registered",
+          "\u2713 API endpoint 'GET /api/users/{id}' registered",
+          "\u2713 API endpoint 'POST /api/users' registered",
+          "\u2713 API endpoint 'PUT /api/users/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/users/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "real_8",
+      "category": "unknown",
+      "prompt_summary": "Create a business analytics dashboard with data visualization, custom reports, filters, export funct",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00023627281188964844,
+      "errors": [],
+      "warnings": [],
+      "config_size": 2661,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.882056",
+        "user_prompt": "Create a business analytics dashboard with data visualization, custom reports, filters, export functionality, and real-time metrics.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'reports' initialized",
+          "\u2713 Database table 'dashboards' initialized",
+          "\u2713 API endpoint 'GET /api/reports' registered",
+          "\u2713 API endpoint 'GET /api/reports/{id}' registered",
+          "\u2713 API endpoint 'POST /api/reports' registered",
+          "\u2713 API endpoint 'PUT /api/reports/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/reports/{id}' registered",
+          "\u2713 API endpoint 'GET /api/dashboards' registered",
+          "\u2713 API endpoint 'GET /api/dashboards/{id}' registered",
+          "\u2713 API endpoint 'POST /api/dashboards' registered",
+          "\u2713 API endpoint 'PUT /api/dashboards/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/dashboards/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 UI page '/analytics' ( Analytics) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 19
+      }
+    },
+    {
+      "prompt_id": "real_9",
+      "category": "unknown",
+      "prompt_summary": "Build a healthcare patient portal with appointment scheduling, medical records, doctor messaging, pr",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0002276897430419922,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1799,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.882383",
+        "user_prompt": "Build a healthcare patient portal with appointment scheduling, medical records, doctor messaging, prescription management, and billing.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "real_10",
+      "category": "unknown",
+      "prompt_summary": "Create an HR management system with employee records, leave management, attendance tracking, payroll",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0002300739288330078,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1802,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.882734",
+        "user_prompt": "Create an HR management system with employee records, leave management, attendance tracking, payroll integration, and performance reviews.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "edge_1",
+      "category": "vague",
+      "prompt_summary": "Build something useful",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0003886222839355469,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1686,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.883245",
+        "user_prompt": "Build something useful",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "edge_2",
+      "category": "vague",
+      "prompt_summary": "App with features and things and stuff",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00022125244140625,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1702,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.883816",
+        "user_prompt": "App with features and things and stuff",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "edge_3",
+      "category": "conflicting",
+      "prompt_summary": "Build a lightweight app with heavy real-time analytics and complex machine learning. Keep it simple ",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00028824806213378906,
+      "errors": [],
+      "warnings": [],
+      "config_size": 2010,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.884170",
+        "user_prompt": "Build a lightweight app with heavy real-time analytics and complex machine learning. Keep it simple but feature-rich with enterprise-grade security and minimal code.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 UI page '/analytics' ( Analytics) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 13
+      }
+    },
+    {
+      "prompt_id": "edge_4",
+      "category": "conflicting",
+      "prompt_summary": "Create a system where guests can manage admin settings but admins have read-only access.",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00021004676818847656,
+      "errors": [],
+      "warnings": [],
+      "config_size": 2024,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.884577",
+        "user_prompt": "Create a system where guests can manage admin settings but admins have read-only access.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 UI page '/admin' ( Admin) registered",
+          "\u2713 Authentication system initialized with 2 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 13
+      }
+    },
+    {
+      "prompt_id": "edge_5",
+      "category": "incomplete",
+      "prompt_summary": "Build an app",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00045418739318847656,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1676,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.884928",
+        "user_prompt": "Build an app",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "edge_6",
+      "category": "incomplete",
+      "prompt_summary": "System with users, products, and orders",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0005478858947753906,
+      "errors": [],
+      "warnings": [],
+      "config_size": 3240,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.885528",
+        "user_prompt": "System with users, products, and orders",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'users' initialized",
+          "\u2713 Database table 'products' initialized",
+          "\u2713 Database table 'orders' initialized",
+          "\u2713 API endpoint 'GET /api/users' registered",
+          "\u2713 API endpoint 'GET /api/users/{id}' registered",
+          "\u2713 API endpoint 'POST /api/users' registered",
+          "\u2713 API endpoint 'PUT /api/users/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/users/{id}' registered",
+          "\u2713 API endpoint 'GET /api/products' registered",
+          "\u2713 API endpoint 'GET /api/products/{id}' registered",
+          "\u2713 API endpoint 'POST /api/products' registered",
+          "\u2713 API endpoint 'PUT /api/products/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/products/{id}' registered",
+          "\u2713 API endpoint 'GET /api/orders' registered",
+          "\u2713 API endpoint 'GET /api/orders/{id}' registered",
+          "\u2713 API endpoint 'POST /api/orders' registered",
+          "\u2713 API endpoint 'PUT /api/orders/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/orders/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 24
+      }
+    },
+    {
+      "prompt_id": "edge_7",
+      "category": "ambiguous",
+      "prompt_summary": "Build social platform with all standard features",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00020384788513183594,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1712,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.886238",
+        "user_prompt": "Build social platform with all standard features",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "edge_8",
+      "category": "ambiguous",
+      "prompt_summary": "Create a marketplace for things between people with verification and payments",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00023698806762695312,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1774,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.886563",
+        "user_prompt": "Create a marketplace for things between people with verification and payments",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'payments' initialized",
+          "\u2713 API endpoint 'GET /api/payments' registered",
+          "\u2713 API endpoint 'GET /api/payments/{id}' registered",
+          "\u2713 API endpoint 'POST /api/payments' registered",
+          "\u2713 API endpoint 'PUT /api/payments/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/payments/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "edge_9",
+      "category": "complex",
+      "prompt_summary": "Build a system with microservices architecture, GraphQL API, React frontend, PostgreSQL database, Re",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.00020313262939453125,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1864,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.886903",
+        "user_prompt": "Build a system with microservices architecture, GraphQL API, React frontend, PostgreSQL database, Redis caching, Kafka message queue, Docker containerization, Kubernetes orchestration, CI/CD pipeline, and monitoring with Prometheus and Grafana. Also include blockchain integration for immutable audit logs.",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    },
+    {
+      "prompt_id": "edge_10",
+      "category": "technical",
+      "prompt_summary": "Implement CRUD operations for normalization with ACID compliance, horizontal scalability, and auto-s",
+      "success": true,
+      "executable": true,
+      "retries": 1,
+      "latency": 0.0002949237823486328,
+      "errors": [],
+      "warnings": [],
+      "config_size": 1793,
+      "execution_log": {
+        "timestamp": "2026-05-06T07:52:40.887215",
+        "user_prompt": "Implement CRUD operations for normalization with ACID compliance, horizontal scalability, and auto-sharding across multiple zones",
+        "stages": {
+          "intent_extraction": {
+            "status": "completed"
+          },
+          "system_design": {
+            "status": "completed"
+          },
+          "schema_generation": {
+            "status": "completed"
+          },
+          "refinement": {
+            "iterations": 1,
+            "validation_results": [
+              {
+                "is_valid": true,
+                "errors": [],
+                "warnings": [],
+                "repairs_applied": []
+              }
+            ],
+            "repairs": [],
+            "final_status": "valid"
+          }
+        },
+        "final_status": "success"
+      },
+      "execution_report": {
+        "is_executable": true,
+        "errors": [],
+        "warnings": [],
+        "simulation_log": [
+          "\u2713 Database table 'items' initialized",
+          "\u2713 API endpoint 'GET /api/items' registered",
+          "\u2713 API endpoint 'GET /api/items/{id}' registered",
+          "\u2713 API endpoint 'POST /api/items' registered",
+          "\u2713 API endpoint 'PUT /api/items/{id}' registered",
+          "\u2713 API endpoint 'DELETE /api/items/{id}' registered",
+          "\u2713 UI page '/login' ( Login) registered",
+          "\u2713 UI page '/dashboard' ( Dashboard) registered",
+          "\u2713 UI page '/profile' ( Profile) registered",
+          "\u2713 Authentication system initialized with 1 roles",
+          "\u2713 Business logic validated (3 rules)",
+          "\u2713 User flow validated: Login \u2192 Dashboard"
+        ],
+        "total_checks": 12
+      }
+    }
+  ],
+  "cost_analysis": {
+    "avg_config_size_bytes": 2111.15,
+    "avg_generation_latency_seconds": 0.0,
+    "estimated_api_calls_per_prompt": 4,
+    "estimated_tokens_per_generation": 527,
+    "quality_score": 100.0,
+    "efficiency_score": 99.9967794418335,
+    "recommendation": "Production-ready with monitoring"
+  }
+}
